@@ -14,13 +14,37 @@ const blogs = [
     lastUpdated: "30th November 2026",
   },
   {
-  slug: "how-to-find-reliable-roofing-contractor-linden-nj",
-  title: "How to Find a Reliable Roofing Contractor in Linden, NJ",
-  description:
-    "Learn how to find a reliable roofing contractor in Linden, NJ. Compare roofers, verify credentials, spot red flags, and get a professional estimate.",
-  image: "/blog/how-to-find-reliable-roofing-contractor-linden-nj.webp",
-  lastUpdated: "9th September 2026",
-},
+    slug: "choose-roofing-contractor-union-county-nj",
+    title: "How to Choose a Roofing Contractor in Union County, NJ",
+    description:
+      "Learn how to choose a roofing contractor in Union County, NJ. Compare credentials, insurance, warranties, estimates, and local roofing expertise.",
+    image: "/blog/roofing-contractor-union-county-nj.webp",
+    lastUpdated: "2nd November 2026",
+  },
+  {
+    slug: "emergency-roof-leak-repair-nj-heavy-rain",
+    title: "What to Do When Your Roof Starts Leaking During Heavy Rain",
+    description:
+      "Discover what to do when your roof leaks during heavy rain, how to minimize water damage, and when to call a New Jersey roofing professional.",
+    image: "/blog/emergency-roof-leak-repair-nj.webp",
+    lastUpdated: "26th October 2026",
+  },
+  {
+    slug: "vinyl-vs-fiber-cement-siding-linden-nj",
+    title: "Vinyl vs. Fiber Cement Siding in Linden, NJ: Which Is Better for Your Home?",
+    description:
+      "Compare vinyl siding in Linden, NJ with fiber cement siding. Explore costs, durability, maintenance, and the best siding for New Jersey homes.",
+    image: "/blog/vinyl-vs-fiber-cement-siding-linden-nj.webp",
+    lastUpdated: "5th October 2026",
+  },
+  {
+    slug: "how-to-find-reliable-roofing-contractor-linden-nj",
+    title: "How to Find a Reliable Roofing Contractor in Linden, NJ",
+    description:
+      "Learn how to find a reliable roofing contractor in Linden, NJ. Compare roofers, verify credentials, spot red flags, and get a professional estimate.",
+    image: "/blog/how-to-find-reliable-roofing-contractor-linden-nj.webp",
+    lastUpdated: "9th September 2026",
+  },
   {
     slug: "best-gutter-installation-company-linden-nj",
     title: "What's the Best Gutter Installation Company in Linden, NJ?",

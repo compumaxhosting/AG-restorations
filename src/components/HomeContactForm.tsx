@@ -15,6 +15,8 @@ const fadeUp = {
   visible: { opacity: 1, y: 0, transition: { duration: 0.6 } },
 };
 
+const WHATSAPP_NUMBER = "19733424134";
+
 function generateRandomNumber(len = 6) {
   let s = "";
   for (let i = 0; i < len; i++) s += Math.floor(Math.random() * 10);
@@ -139,12 +141,43 @@ export default function ContactForm() {
       const result = await response.json();
 
       if (response.ok) {
-        Swal.fire({
+        const finalName = String(formData.get("name") || "");
+        const finalEmail = String(formData.get("email") || "");
+        const finalMessage = String(formData.get("message") || "");
+        const whatsappMessage = [
+          "🏠 *AG RESTORATIONS*",
+          "📋 *NEW APPOINTMENT REQUEST*",
+          "",
+          "👤 *CONTACT DETAILS*",
+          `• Name: ${finalName}`,
+          `• Email: ${finalEmail}`,
+          `• Phone: ${phoneNumber}`,
+          "",
+          "🛠️ *SERVICE*",
+          service,
+          "",
+          "💬 *HOW CAN WE HELP?*",
+          finalMessage,
+          "",
+          "Thank you for choosing AG Restorations!",
+        ].join("\n");
+        const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+          whatsappMessage
+        )}`;
+
+        await Swal.fire({
           icon: "success",
-          title: "Message Sent!",
-          text: "Your request has been sent successfully.",
+          title: "Form Submitted!",
+          text: "Opening WhatsApp with your details. You can also continue now.",
           confirmButtonColor: "#e63a27",
+          confirmButtonText: "Continue to WhatsApp",
+          timer: 2500,
+          timerProgressBar: true,
+          allowOutsideClick: false,
+          allowEscapeKey: false,
         });
+
+        window.location.assign(whatsappUrl);
 
         form.reset();
         setPhoneNumber("");
