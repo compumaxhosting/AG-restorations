@@ -122,6 +122,55 @@ export default function GutterInstallationContent() {
             </p>
           </div>
 
+          {/* Service Areas */}
+          <div className="mb-10">
+            <h2 className="text-2xl font-bold text-[#1b2a41] mb-4">
+              Gutter Installation in Linden, NJ and Surrounding Communities
+            </h2>
+
+            <p className="text-gray-600 leading-relaxed">
+              AG Restorations proudly provides professional gutter installation,
+              seamless gutter replacement, and gutter services throughout
+              Linden, Union County, NJ, and surrounding New Jersey communities.
+              Our gutter installation service areas include:
+            </p>
+
+            <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-2 text-gray-600 list-disc pl-5 mt-4">
+              <li>Linden, NJ</li>
+              <li>Elizabeth, NJ</li>
+              <li>Rahway, NJ</li>
+              <li>Roselle, NJ</li>
+              <li>Roselle Park, NJ</li>
+              <li>Clark, NJ</li>
+              <li>Cranford, NJ</li>
+              <li>Winfield, NJ</li>
+              <li>Kenilworth, NJ</li>
+              <li>Hillside, NJ</li>
+              <li>Union, NJ</li>
+              <li>Westfield, NJ</li>
+              <li>Carteret, NJ</li>
+              <li>Woodbridge, NJ</li>
+              <li>Avenel, NJ</li>
+              <li>Colonia, NJ</li>
+            </ul>
+
+            <p className="text-gray-600 leading-relaxed mt-5">
+              Whether you need new seamless gutters, gutter replacement, or
+              improved drainage protection, AG Restorations is committed to
+              helping homeowners protect their properties with dependable gutter
+              solutions.
+            </p>
+
+            <p className="mt-5 font-semibold text-[#1b2a41]">
+              Looking for professional gutter installation near Linden, NJ?
+              Contact{" "}
+              <Link href="/contact-us" className="text-red-500 hover:underline">
+                AG Restorations
+              </Link>{" "}
+              today to request your free estimate!
+            </p>
+          </div>
+
           {/* FAQ */}
           <div className="mb-10">
             <h2 className="text-2xl font-bold text-[#1b2a41] mb-6">

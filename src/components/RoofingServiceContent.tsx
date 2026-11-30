@@ -131,6 +131,55 @@ export default function RoofingServiceContent() {
             </p>
           </div>
 
+          {/* Service Areas */}
+          <div className="mb-10">
+            <h2 className="text-2xl font-bold text-[#1b2a41] mb-4">
+              Roofing Services in Union County, NJ and Surrounding Communities
+            </h2>
+
+            <p className="text-gray-600 leading-relaxed">
+              AG Restorations proudly provides reliable, professional roofing
+              services throughout Union County, New Jersey, and nearby
+              communities. From roof repair to complete roof replacement in
+              Linden, NJ, our roofing contractors deliver dependable solutions
+              for residential and commercial properties.
+            </p>
+
+            <h3 className="text-lg font-bold text-[#1b2a41] mt-5 mb-3">
+              Union County Service Areas
+            </h3>
+
+            <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-2 text-gray-600 list-disc pl-5">
+              <li>Elizabeth, NJ</li>
+              <li>Union, NJ</li>
+              <li>Westfield, NJ</li>
+              <li>Plainfield, NJ</li>
+              <li>Summit, NJ</li>
+              <li>Cranford, NJ</li>
+              <li>Linden, NJ</li>
+              <li>Rahway, NJ</li>
+              <li>Roselle, NJ</li>
+              <li>Roselle Park, NJ</li>
+              <li>Hillside, NJ</li>
+              <li>Springfield, NJ</li>
+              <li>Kenilworth, NJ</li>
+              <li>Garwood, NJ</li>
+              <li>Fanwood, NJ</li>
+              <li>Scotch Plains, NJ</li>
+              <li>Clark, NJ</li>
+              <li>Mountainside, NJ</li>
+              <li>Berkeley Heights, NJ</li>
+              <li>New Providence, NJ</li>
+            </ul>
+
+            <p className="text-gray-600 leading-relaxed mt-5">
+              Whether you&apos;re located in Union County or a neighboring New
+              Jersey community, AG Restorations is committed to providing
+              dependable roofing services, lasting workmanship, and quality
+              results for your roof repair or roof replacement project.
+            </p>
+          </div>
+
           {/* FAQ */}
           <div className="mb-10">
             <h2 className="text-2xl font-bold text-[#1b2a41] mb-6">

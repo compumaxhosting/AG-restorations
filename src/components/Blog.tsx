@@ -6,6 +6,14 @@ import Image from "next/image";
 /* ================= BLOG DATA ================= */
 const blogs = [
   {
+    slug: "gutter-installation-linden-nj",
+    title: "Gutter Installation in Linden, NJ and Surrounding Communities",
+    description:
+      "Learn how professional gutter installation protects Linden homes, supports drainage, and prevents moisture-related property damage.",
+    image: "/blog/gutter-installation-linden-nj-blog.webp",
+    lastUpdated: "30th November 2026",
+  },
+  {
   slug: "how-to-find-reliable-roofing-contractor-linden-nj",
   title: "How to Find a Reliable Roofing Contractor in Linden, NJ",
   description:

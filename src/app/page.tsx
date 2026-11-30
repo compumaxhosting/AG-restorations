@@ -58,7 +58,7 @@ export default function Home() {
     <>
       <Headerto />
       <StickyNavbar />
-      <ContactBar />
+      <ContactBar /> 
       <HeroSection />
 
       {/* 🚀 BELOW THE FOLD (lazy hydration) */}
