@@ -48,7 +48,7 @@ export default function Headerto() {
       <div className="flex md:hidden items-center justify-between h-36 px-4 bg-[#e63a27]">
         <Link href="/" aria-label="Go to homepage">
           <Image
-            src="/logo.avif"
+            src="/logo-header.png"
             alt="AG Restorations Logo"
             width={160}
             height={100}
@@ -69,7 +69,7 @@ export default function Headerto() {
         <div className="absolute inset-0 flex items-center pl-[clamp(10px,3vw,40px)]">
           <Link href="/" aria-label="Go to homepage">
             <Image
-              src="/logo.avif"
+              src="/logo-header.png"
               alt="AG Restorations Logo"
               width={260}
               height={100}
@@ -247,7 +247,7 @@ export default function Headerto() {
 
           <div className="relative w-full h-20 mb-6 px-6">
             <Image
-              src="/logo.avif"
+              src="/logo-header.png"
               alt="Logo"
               fill
               sizes="(max-width: 768px) 85vw, 320px"

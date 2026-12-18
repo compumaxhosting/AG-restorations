@@ -6,6 +6,14 @@ import Image from "next/image";
 /* ================= BLOG DATA ================= */
 const blogs = [
   {
+    slug: "best-roofing-services-linden-nj",
+    title: "Best Roofing Services in Linden, NJ: A Homeowner's Guide",
+    description:
+      "Discover roofing services in Linden, NJ, including roof repair, replacement, roofing materials, maintenance, and choosing a reliable contractor.",
+    image: "/blog/best-roofing-services-linden-nj.webp",
+    lastUpdated: "18th December 2026",
+  },
+  {
     slug: "gutter-installation-linden-nj",
     title: "Gutter Installation in Linden, NJ and Surrounding Communities",
     description:
