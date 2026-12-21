@@ -2,6 +2,8 @@ import "./globals.css";
 import { Inter, Be_Vietnam_Pro } from "next/font/google";
 import type { Metadata } from "next";
 import Script from "next/script";
+import { SpeedInsights } from "@vercel/speed-insights/next";
+import WebVitals from "@/components/WebVitals";
 
 // ✅ Fonts
 const inter = Inter({
@@ -125,6 +127,8 @@ export default function RootLayout({
     <html lang="en" className={`${inter.variable} ${bevietnam.variable}`}>
       <body>
         {children}
+        <WebVitals />
+        <SpeedInsights />
 
         {/* ✅ Google Analytics */}
         <Script
